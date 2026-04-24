@@ -1,0 +1,25 @@
+{
+  "name": "celo-vote-battle-contracts",
+  "version": "1.0.0",
+  "description": "Vote Battle dApp on Celo blockchain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network celo"
+  },
+  "keywords": [
+    "celo",
+    "solidity",
+    "smart-contracts",
+    "vote-battle",
+    "blockchain",
+    "web3",
+    "voting"
+  ],
+  "author": "brventonbeshers-ship-it",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
